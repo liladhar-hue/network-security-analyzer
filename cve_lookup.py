@@ -1,7 +1,7 @@
 import requests
 import time
 
-NVD_API_KEY = "d7e80c2a-6b17-450f-b3d8-3bc136800594"  
+NVD_API_KEY "add your api key"  
 NVD_BASE_URL = "https://services.nvd.nist.gov/rest/json/cves/2.0"
 
 def search_cves(keyword: str, max_results: int = 5) -> list:
